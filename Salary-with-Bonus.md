@@ -43,7 +43,4 @@ Print the seller's total salary, formatted as shown in the examples.
 
 ---
 
-## Formula
-
-To calculate the final salary:
 
